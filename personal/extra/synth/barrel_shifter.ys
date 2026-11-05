@@ -1,0 +1,10 @@
+read_verilog -sv rtl/barrel_shifter.v
+hierarchy -check -top barrel_shifter
+proc
+opt
+techmap
+opt
+write_json synth/barrel_shifter_net.json
+write_verilog synth/barrel_shifter_net.v
+show -format png -prefix synth/barrel_shifter
+tee -o synth/barrel_shifter_stat.txt stat

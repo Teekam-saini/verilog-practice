@@ -1,0 +1,17 @@
+
+10. Printing statistics.
+
+=== cla_4 ===
+
+   Number of wires:                 32
+   Number of wire bits:             82
+   Number of public wires:          11
+   Number of public wire bits:      61
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 39
+     $_AND_                         21
+     $_OR_                          10
+     $_XOR_                          8
+

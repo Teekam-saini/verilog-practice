@@ -1,0 +1,10 @@
+read_verilog -sv rtl/cla_4.v
+hierarchy -check -top cla_4
+proc
+opt
+techmap
+opt
+write_json synth/cla_4_net.json
+write_verilog synth/cla_4_net.v
+show -format png -prefix synth/cla_4
+tee -o synth/cla_4_stat.txt stat
