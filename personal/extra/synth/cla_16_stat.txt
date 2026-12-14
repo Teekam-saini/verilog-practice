@@ -1,0 +1,59 @@
+
+11. Printing statistics.
+
+=== cla_16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+       85 wire bits
+        8 public wires
+       63 public wire bits
+        5 ports
+       50 port bits
+       26 cells
+       16   $_AND_
+       10   $_OR_
+        4 submodules
+        4   cla_4
+
+=== cla_4 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       32 wires
+       82 wire bits
+       11 public wires
+       61 public wire bits
+        7 ports
+       16 port bits
+       39 cells
+       21   $_AND_
+       10   $_OR_
+        8   $_XOR_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      182 cla_16
+       39 cla_4
+
+        +----------Count including submodules.
+        | 
+      158 wires
+      413 wire bits
+       52 public wires
+      307 public wire bits
+       33 ports
+      114 port bits
+        - memories
+        - memory bits
+        - processes
+      182 cells
+      100   $_AND_
+       50   $_OR_
+       32   $_XOR_
+        4 submodules
+        4   cla_4
+

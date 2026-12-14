@@ -1,5 +1,5 @@
 {
-  "creator": "Yosys 0.33 (git sha1 2584903a060)",
+  "creator": "Yosys 0.62 (git sha1 v0.62, g++ 15.3.0 -fPIC -O3)",
   "modules": {
     "cla_4": {
       "attributes": {
@@ -37,89 +37,13 @@
         }
       },
       "cells": {
-        "$auto$simplemap.cc:126:simplemap_reduce$168": {
-          "hide_name": 1,
-          "type": "$_AND_",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "rtl/cla_4.v:30.13-30.20"
-          },
-          "port_directions": {
-            "A": "input",
-            "B": "input",
-            "Y": "output"
-          },
-          "connections": {
-            "A": [ 18 ],
-            "B": [ 19 ],
-            "Y": [ 20 ]
-          }
-        },
-        "$auto$simplemap.cc:126:simplemap_reduce$169": {
-          "hide_name": 1,
-          "type": "$_AND_",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "rtl/cla_4.v:30.13-30.20"
-          },
-          "port_directions": {
-            "A": "input",
-            "B": "input",
-            "Y": "output"
-          },
-          "connections": {
-            "A": [ 21 ],
-            "B": [ 22 ],
-            "Y": [ 23 ]
-          }
-        },
-        "$auto$simplemap.cc:126:simplemap_reduce$171": {
-          "hide_name": 1,
-          "type": "$_AND_",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "rtl/cla_4.v:30.13-30.20"
-          },
-          "port_directions": {
-            "A": "input",
-            "B": "input",
-            "Y": "output"
-          },
-          "connections": {
-            "A": [ 20 ],
-            "B": [ 23 ],
-            "Y": [ 16 ]
-          }
-        },
-        "$auto$simplemap.cc:75:simplemap_bitop$133": {
+        "$auto$simplemap.cc:106:simplemap_bitop$131": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
           },
           "attributes": {
             "src": "rtl/cla_4.v:17.16-17.27"
-          },
-          "port_directions": {
-            "A": "input",
-            "B": "input",
-            "Y": "output"
-          },
-          "connections": {
-            "A": [ 2 ],
-            "B": [ 6 ],
-            "Y": [ 24 ]
-          }
-        },
-        "$auto$simplemap.cc:75:simplemap_bitop$134": {
-          "hide_name": 1,
-          "type": "$_XOR_",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "rtl/cla_4.v:18.16-18.27"
           },
           "port_directions": {
             "A": "input",
@@ -132,26 +56,7 @@
             "Y": [ 18 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$135": {
-          "hide_name": 1,
-          "type": "$_AND_",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "rtl/cla_4.v:17.16-17.27"
-          },
-          "port_directions": {
-            "A": "input",
-            "B": "input",
-            "Y": "output"
-          },
-          "connections": {
-            "A": [ 3 ],
-            "B": [ 7 ],
-            "Y": [ 25 ]
-          }
-        },
-        "$auto$simplemap.cc:75:simplemap_bitop$136": {
+        "$auto$simplemap.cc:106:simplemap_bitop$132": {
           "hide_name": 1,
           "type": "$_XOR_",
           "parameters": {
@@ -165,12 +70,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 3 ],
-            "B": [ 7 ],
+            "A": [ 2 ],
+            "B": [ 6 ],
             "Y": [ 19 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$137": {
+        "$auto$simplemap.cc:106:simplemap_bitop$133": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -184,12 +89,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 4 ],
-            "B": [ 8 ],
-            "Y": [ 26 ]
+            "A": [ 3 ],
+            "B": [ 7 ],
+            "Y": [ 20 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$138": {
+        "$auto$simplemap.cc:106:simplemap_bitop$134": {
           "hide_name": 1,
           "type": "$_XOR_",
           "parameters": {
@@ -203,12 +108,50 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 4 ],
-            "B": [ 8 ],
+            "A": [ 3 ],
+            "B": [ 7 ],
             "Y": [ 21 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$139": {
+        "$auto$simplemap.cc:106:simplemap_bitop$135": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/cla_4.v:17.16-17.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 8 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$auto$simplemap.cc:106:simplemap_bitop$136": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/cla_4.v:18.16-18.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 8 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$auto$simplemap.cc:106:simplemap_bitop$137": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -224,10 +167,10 @@
           "connections": {
             "A": [ 5 ],
             "B": [ 9 ],
-            "Y": [ 27 ]
+            "Y": [ 24 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$140": {
+        "$auto$simplemap.cc:106:simplemap_bitop$138": {
           "hide_name": 1,
           "type": "$_XOR_",
           "parameters": {
@@ -243,10 +186,10 @@
           "connections": {
             "A": [ 5 ],
             "B": [ 9 ],
-            "Y": [ 22 ]
+            "Y": [ 25 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$141": {
+        "$auto$simplemap.cc:106:simplemap_bitop$139": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -260,12 +203,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 18 ],
+            "A": [ 19 ],
             "B": [ 10 ],
-            "Y": [ 28 ]
+            "Y": [ 26 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$142": {
+        "$auto$simplemap.cc:106:simplemap_bitop$140": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -279,12 +222,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 24 ],
-            "B": [ 28 ],
-            "Y": [ 29 ]
+            "A": [ 18 ],
+            "B": [ 26 ],
+            "Y": [ 27 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$143": {
+        "$auto$simplemap.cc:106:simplemap_bitop$141": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -298,12 +241,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 19 ],
-            "B": [ 24 ],
-            "Y": [ 30 ]
+            "A": [ 21 ],
+            "B": [ 18 ],
+            "Y": [ 28 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$144": {
+        "$auto$simplemap.cc:106:simplemap_bitop$142": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -317,12 +260,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 25 ],
-            "B": [ 30 ],
-            "Y": [ 31 ]
+            "A": [ 20 ],
+            "B": [ 28 ],
+            "Y": [ 29 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$146": {
+        "$auto$simplemap.cc:106:simplemap_bitop$144": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -336,12 +279,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 20 ],
+            "A": [ 30 ],
             "B": [ 10 ],
-            "Y": [ 32 ]
+            "Y": [ 31 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$147": {
+        "$auto$simplemap.cc:106:simplemap_bitop$145": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -355,12 +298,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 31 ],
-            "B": [ 32 ],
-            "Y": [ 33 ]
+            "A": [ 29 ],
+            "B": [ 31 ],
+            "Y": [ 32 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$148": {
+        "$auto$simplemap.cc:106:simplemap_bitop$146": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -374,12 +317,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 25 ],
-            "B": [ 21 ],
-            "Y": [ 34 ]
+            "A": [ 20 ],
+            "B": [ 23 ],
+            "Y": [ 33 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$149": {
+        "$auto$simplemap.cc:106:simplemap_bitop$147": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -393,12 +336,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 26 ],
-            "B": [ 34 ],
-            "Y": [ 35 ]
+            "A": [ 22 ],
+            "B": [ 33 ],
+            "Y": [ 34 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$150": {
+        "$auto$simplemap.cc:106:simplemap_bitop$148": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -412,12 +355,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 36 ],
-            "B": [ 24 ],
-            "Y": [ 37 ]
+            "A": [ 35 ],
+            "B": [ 18 ],
+            "Y": [ 36 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$151": {
+        "$auto$simplemap.cc:106:simplemap_bitop$149": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -431,12 +374,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 35 ],
-            "B": [ 37 ],
-            "Y": [ 38 ]
+            "A": [ 34 ],
+            "B": [ 36 ],
+            "Y": [ 37 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$152": {
+        "$auto$simplemap.cc:106:simplemap_bitop$150": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -450,12 +393,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 21 ],
-            "B": [ 19 ],
-            "Y": [ 36 ]
+            "A": [ 23 ],
+            "B": [ 21 ],
+            "Y": [ 35 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$153": {
+        "$auto$simplemap.cc:106:simplemap_bitop$151": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -469,12 +412,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 36 ],
-            "B": [ 18 ],
-            "Y": [ 39 ]
+            "A": [ 35 ],
+            "B": [ 19 ],
+            "Y": [ 38 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$154": {
+        "$auto$simplemap.cc:106:simplemap_bitop$152": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -488,12 +431,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 39 ],
+            "A": [ 38 ],
             "B": [ 10 ],
-            "Y": [ 40 ]
+            "Y": [ 39 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$155": {
+        "$auto$simplemap.cc:106:simplemap_bitop$153": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -507,12 +450,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 38 ],
-            "B": [ 40 ],
-            "Y": [ 41 ]
+            "A": [ 37 ],
+            "B": [ 39 ],
+            "Y": [ 40 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$156": {
+        "$auto$simplemap.cc:106:simplemap_bitop$154": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -526,12 +469,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 23 ],
-            "B": [ 25 ],
+            "A": [ 41 ],
+            "B": [ 20 ],
             "Y": [ 42 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$157": {
+        "$auto$simplemap.cc:106:simplemap_bitop$155": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -550,7 +493,7 @@
             "Y": [ 44 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$158": {
+        "$auto$simplemap.cc:106:simplemap_bitop$156": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -569,7 +512,7 @@
             "Y": [ 17 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$159": {
+        "$auto$simplemap.cc:106:simplemap_bitop$157": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -583,12 +526,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 23 ],
-            "B": [ 19 ],
+            "A": [ 41 ],
+            "B": [ 21 ],
             "Y": [ 46 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$160": {
+        "$auto$simplemap.cc:106:simplemap_bitop$158": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -603,11 +546,11 @@
           },
           "connections": {
             "A": [ 46 ],
-            "B": [ 18 ],
+            "B": [ 19 ],
             "Y": [ 47 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$161": {
+        "$auto$simplemap.cc:106:simplemap_bitop$159": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -626,7 +569,7 @@
             "Y": [ 48 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$162": {
+        "$auto$simplemap.cc:106:simplemap_bitop$160": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -645,26 +588,7 @@
             "Y": [ 15 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$163": {
-          "hide_name": 1,
-          "type": "$_XOR_",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "rtl/cla_4.v:27.19-27.30"
-          },
-          "port_directions": {
-            "A": "input",
-            "B": "input",
-            "Y": "output"
-          },
-          "connections": {
-            "A": [ 18 ],
-            "B": [ 10 ],
-            "Y": [ 11 ]
-          }
-        },
-        "$auto$simplemap.cc:75:simplemap_bitop$164": {
+        "$auto$simplemap.cc:106:simplemap_bitop$161": {
           "hide_name": 1,
           "type": "$_XOR_",
           "parameters": {
@@ -679,11 +603,11 @@
           },
           "connections": {
             "A": [ 19 ],
-            "B": [ 29 ],
-            "Y": [ 12 ]
+            "B": [ 10 ],
+            "Y": [ 11 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$165": {
+        "$auto$simplemap.cc:106:simplemap_bitop$162": {
           "hide_name": 1,
           "type": "$_XOR_",
           "parameters": {
@@ -698,11 +622,11 @@
           },
           "connections": {
             "A": [ 21 ],
-            "B": [ 33 ],
-            "Y": [ 13 ]
+            "B": [ 27 ],
+            "Y": [ 12 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$166": {
+        "$auto$simplemap.cc:106:simplemap_bitop$163": {
           "hide_name": 1,
           "type": "$_XOR_",
           "parameters": {
@@ -716,12 +640,31 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 22 ],
-            "B": [ 41 ],
+            "A": [ 23 ],
+            "B": [ 32 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$simplemap.cc:106:simplemap_bitop$164": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/cla_4.v:27.19-27.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25 ],
+            "B": [ 40 ],
             "Y": [ 14 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$172": {
+        "$auto$simplemap.cc:106:simplemap_bitop$170": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -735,12 +678,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 22 ],
-            "B": [ 26 ],
+            "A": [ 25 ],
+            "B": [ 22 ],
             "Y": [ 49 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$173": {
+        "$auto$simplemap.cc:106:simplemap_bitop$171": {
           "hide_name": 1,
           "type": "$_OR_",
           "parameters": {
@@ -754,12 +697,12 @@
             "Y": "output"
           },
           "connections": {
-            "A": [ 27 ],
+            "A": [ 24 ],
             "B": [ 49 ],
             "Y": [ 43 ]
           }
         },
-        "$auto$simplemap.cc:75:simplemap_bitop$175": {
+        "$auto$simplemap.cc:106:simplemap_bitop$173": {
           "hide_name": 1,
           "type": "$_AND_",
           "parameters": {
@@ -774,71 +717,128 @@
           },
           "connections": {
             "A": [ 46 ],
-            "B": [ 24 ],
+            "B": [ 18 ],
             "Y": [ 45 ]
+          }
+        },
+        "$auto$simplemap.cc:157:simplemap_reduce$166": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/cla_4.v:30.13-30.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 19 ],
+            "B": [ 21 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$auto$simplemap.cc:157:simplemap_reduce$167": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/cla_4.v:30.13-30.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23 ],
+            "B": [ 25 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$auto$simplemap.cc:157:simplemap_reduce$169": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/cla_4.v:30.13-30.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30 ],
+            "B": [ 41 ],
+            "Y": [ 16 ]
           }
         }
       },
       "netnames": {
         "$and$rtl/cla_4.v:21$12_Y": {
           "hide_name": 1,
-          "bits": [ 28 ],
+          "bits": [ 26 ],
           "attributes": {
             "src": "rtl/cla_4.v:21.17-21.26"
           }
         },
         "$and$rtl/cla_4.v:22$14_Y": {
           "hide_name": 1,
-          "bits": [ 30 ],
+          "bits": [ 28 ],
           "attributes": {
             "src": "rtl/cla_4.v:22.18-22.27"
           }
         },
         "$and$rtl/cla_4.v:22$16_Y": {
           "hide_name": 1,
-          "bits": [ 20 ],
+          "bits": [ 30 ],
           "attributes": {
             "src": "rtl/cla_4.v:22.29-22.38"
           }
         },
         "$and$rtl/cla_4.v:22$17_Y": {
           "hide_name": 1,
-          "bits": [ 32 ],
+          "bits": [ 31 ],
           "attributes": {
             "src": "rtl/cla_4.v:22.29-22.43"
           }
         },
         "$and$rtl/cla_4.v:23$19_Y": {
           "hide_name": 1,
-          "bits": [ 34 ],
+          "bits": [ 33 ],
           "attributes": {
             "src": "rtl/cla_4.v:23.18-23.27"
           }
         },
         "$and$rtl/cla_4.v:23$21_Y": {
           "hide_name": 1,
-          "bits": [ 36 ],
+          "bits": [ 35 ],
           "attributes": {
             "src": "rtl/cla_4.v:23.29-23.38"
           }
         },
         "$and$rtl/cla_4.v:23$22_Y": {
           "hide_name": 1,
-          "bits": [ 37 ],
+          "bits": [ 36 ],
           "attributes": {
             "src": "rtl/cla_4.v:23.29-23.43"
           }
         },
         "$and$rtl/cla_4.v:23$25_Y": {
           "hide_name": 1,
-          "bits": [ 39 ],
+          "bits": [ 38 ],
           "attributes": {
             "src": "rtl/cla_4.v:23.44-23.58"
           }
         },
         "$and$rtl/cla_4.v:23$26_Y": {
           "hide_name": 1,
-          "bits": [ 40 ],
+          "bits": [ 39 ],
           "attributes": {
             "src": "rtl/cla_4.v:23.44-23.63"
           }
@@ -852,7 +852,7 @@
         },
         "$and$rtl/cla_4.v:24$30_Y": {
           "hide_name": 1,
-          "bits": [ 23 ],
+          "bits": [ 41 ],
           "attributes": {
             "src": "rtl/cla_4.v:24.30-24.39"
           }
@@ -894,21 +894,21 @@
         },
         "$or$rtl/cla_4.v:22$15_Y": {
           "hide_name": 1,
-          "bits": [ 31 ],
+          "bits": [ 29 ],
           "attributes": {
             "src": "rtl/cla_4.v:22.12-22.27"
           }
         },
         "$or$rtl/cla_4.v:23$20_Y": {
           "hide_name": 1,
-          "bits": [ 35 ],
+          "bits": [ 34 ],
           "attributes": {
             "src": "rtl/cla_4.v:23.12-23.27"
           }
         },
         "$or$rtl/cla_4.v:23$23_Y": {
           "hide_name": 1,
-          "bits": [ 38 ],
+          "bits": [ 37 ],
           "attributes": {
             "src": "rtl/cla_4.v:23.12-23.43"
           }
@@ -943,7 +943,7 @@
         },
         "c": {
           "hide_name": 0,
-          "bits": [ 10, 29, 33, 41, 15 ],
+          "bits": [ 10, 27, 32, 40, 15 ],
           "attributes": {
             "src": "rtl/cla_4.v:9.11-9.12"
           }
@@ -964,7 +964,7 @@
         },
         "g": {
           "hide_name": 0,
-          "bits": [ 24, 25, 26, 27 ],
+          "bits": [ 18, 20, 22, 24 ],
           "attributes": {
             "src": "rtl/cla_4.v:8.13-8.14"
           }
@@ -986,7 +986,7 @@
         },
         "p": {
           "hide_name": 0,
-          "bits": [ 18, 19, 21, 22 ],
+          "bits": [ 19, 21, 23, 25 ],
           "attributes": {
             "src": "rtl/cla_4.v:8.11-8.12"
           }
