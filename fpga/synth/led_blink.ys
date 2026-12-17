@@ -1,0 +1,10 @@
+read_verilog -sv rtl/led_blink.v
+hierarchy -check -top led_blink
+proc
+opt
+techmap
+opt
+write_json synth/led_blink_net.json
+write_verilog synth/led_blink_net.v
+show -format png -prefix synth/led_blink
+tee -o synth/led_blink_stat.txt stat

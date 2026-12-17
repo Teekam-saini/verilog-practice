@@ -1,0 +1,203 @@
+#! /nix/store/vjdni4zq620mc4lklzm59ydv0iv0f5bd-iverilog-13.0/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "/nix/store/vjdni4zq620mc4lklzm59ydv0iv0f5bd-iverilog-13.0/lib/ivl/system.vpi";
+:vpi_module "/nix/store/vjdni4zq620mc4lklzm59ydv0iv0f5bd-iverilog-13.0/lib/ivl/vhdl_sys.vpi";
+:vpi_module "/nix/store/vjdni4zq620mc4lklzm59ydv0iv0f5bd-iverilog-13.0/lib/ivl/vhdl_textio.vpi";
+:vpi_module "/nix/store/vjdni4zq620mc4lklzm59ydv0iv0f5bd-iverilog-13.0/lib/ivl/v2005_math.vpi";
+:vpi_module "/nix/store/vjdni4zq620mc4lklzm59ydv0iv0f5bd-iverilog-13.0/lib/ivl/va_math.vpi";
+S_0x642d773c03b0 .scope module, "tb_led_blink" "tb_led_blink" 2 3;
+ .timescale -9 -12;
+P_0x642d773ccfa0 .param/l "width" 0 2 5, +C4<00000000000000000000000000001000>;
+v0x642d773ea990_0 .var "clk", 0 0;
+v0x642d773eaa30_0 .var/i "fail_count", 31 0;
+v0x642d773eaaf0_0 .net "leds", 5 0, L_0x642d773bbfd0;  1 drivers
+v0x642d773eabc0_0 .var "model_cnt", 7 0;
+v0x642d773eac80_0 .var/i "pass_count", 31 0;
+v0x642d773eadb0_0 .var/i "wrap_count", 31 0;
+S_0x642d773cb2d0 .scope task, "check" "check" 2 64, 2 64 0, S_0x642d773c03b0;
+ .timescale -9 -12;
+v0x642d773bc120_0 .var "exp_val", 5 0;
+v0x642d773bdc70_0 .var "test_name", 239 0;
+TD_tb_led_blink.check ;
+    %load/vec4 v0x642d773eaaf0_0;
+    %load/vec4 v0x642d773bc120_0;
+    %cmp/e;
+    %jmp/0xz  T_0.0, 6;
+    %load/vec4 v0x642d773eac80_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0x642d773eac80_0, 0, 32;
+    %jmp T_0.1;
+T_0.0 ;
+    %load/vec4 v0x642d773eaa30_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0x642d773eaa30_0, 0, 32;
+    %vpi_call 2 73 "$display", "FAIL: %0s | t=%0t | Expected=%b | Got=%b", v0x642d773bdc70_0, $time, v0x642d773bc120_0, v0x642d773eaaf0_0 {0 0 0};
+T_0.1 ;
+    %end;
+S_0x642d773ea2a0 .scope module, "dut" "led_blink" 2 20, 3 1 0, S_0x642d773c03b0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /OUTPUT 6 "leds";
+P_0x642d773ea4a0 .param/l "width" 0 3 2, +C4<00000000000000000000000000001000>;
+L_0x642d773bbfd0 .functor NOT 6, L_0x642d773eae90, C4<000000>, C4<000000>, C4<000000>;
+v0x642d773ea5d0_0 .net *"_ivl_1", 5 0, L_0x642d773eae90;  1 drivers
+v0x642d773ea6d0_0 .net "clk", 0 0, v0x642d773ea990_0;  1 drivers
+v0x642d773ea790_0 .var "cnt", 7 0;
+v0x642d773ea850_0 .net "leds", 5 0, L_0x642d773bbfd0;  alias, 1 drivers
+E_0x642d77392960 .event posedge, v0x642d773ea6d0_0;
+L_0x642d773eae90 .part v0x642d773ea790_0, 2, 6;
+    .scope S_0x642d773ea2a0;
+T_1 ;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v0x642d773ea790_0, 0, 8;
+    %end;
+    .thread T_1;
+    .scope S_0x642d773ea2a0;
+T_2 ;
+    %wait E_0x642d77392960;
+    %load/vec4 v0x642d773ea790_0;
+    %addi 1, 0, 8;
+    %assign/vec4 v0x642d773ea790_0, 0;
+    %jmp T_2;
+    .thread T_2;
+    .scope S_0x642d773c03b0;
+T_3 ;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v0x642d773eabc0_0, 0, 8;
+    %end;
+    .thread T_3;
+    .scope S_0x642d773c03b0;
+T_4 ;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x642d773ea990_0, 0, 1;
+T_4.0 ;
+    %delay 5000, 0;
+    %load/vec4 v0x642d773ea990_0;
+    %inv;
+    %store/vec4 v0x642d773ea990_0, 0, 1;
+    %jmp T_4.0;
+T_4.1 ;
+    %end;
+    .thread T_4;
+    .scope S_0x642d773c03b0;
+T_5 ;
+    %wait E_0x642d77392960;
+    %load/vec4 v0x642d773eabc0_0;
+    %addi 1, 0, 8;
+    %assign/vec4 v0x642d773eabc0_0, 0;
+    %jmp T_5;
+    .thread T_5;
+    .scope S_0x642d773c03b0;
+T_6 ;
+    %vpi_call 2 56 "$dumpfile", "sim/led_blink.vcd" {0 0 0};
+    %vpi_call 2 57 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x642d773c03b0 {0 0 0};
+    %end;
+    .thread T_6;
+    .scope S_0x642d773c03b0;
+T_7 ;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0x642d773eac80_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0x642d773eaa30_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0x642d773eadb0_0, 0, 32;
+    %delay 1000, 0;
+    %load/vec4 v0x642d773eabc0_0;
+    %parti/s 6, 2, 3;
+    %inv;
+    %store/vec4 v0x642d773bc120_0, 0, 6;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1349482341, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1915581808, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 544629100, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 30053, 0, 16; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v0x642d773bdc70_0, 0, 240;
+    %fork TD_tb_led_blink.check, S_0x642d773cb2d0;
+    %join;
+    %pushi/vec4 768, 0, 32;
+T_7.0 %dup/vec4;
+    %cmpi/s 0, 0, 32;
+    %jmp/1xz T_7.1, 5;
+    %jmp/1 T_7.1, 4;
+    %subi 1, 0, 32;
+    %wait E_0x642d77392960;
+    %delay 1000, 0;
+    %load/vec4 v0x642d773eabc0_0;
+    %parti/s 6, 2, 3;
+    %inv;
+    %store/vec4 v0x642d773bc120_0, 0, 6;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 17263, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1970173033, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 28263, 0, 16; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v0x642d773bdc70_0, 0, 240;
+    %fork TD_tb_led_blink.check, S_0x642d773cb2d0;
+    %join;
+    %load/vec4 v0x642d773eabc0_0;
+    %pad/u 32;
+    %cmpi/e 0, 0, 32;
+    %jmp/0xz  T_7.2, 4;
+    %load/vec4 v0x642d773eadb0_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0x642d773eadb0_0, 0, 32;
+T_7.2 ;
+    %jmp T_7.0;
+T_7.1 ;
+    %pop/vec4 1;
+    %load/vec4 v0x642d773eadb0_0;
+    %cmpi/s 2, 0, 32;
+    %flag_inv 5; GE is !LT
+    %jmp/0xz  T_7.4, 5;
+    %load/vec4 v0x642d773eac80_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0x642d773eac80_0, 0, 32;
+    %jmp T_7.5;
+T_7.4 ;
+    %load/vec4 v0x642d773eaa30_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0x642d773eaa30_0, 0, 32;
+    %vpi_call 2 104 "$display", "FAIL: counter did not wrap twice" {0 0 0};
+T_7.5 ;
+    %vpi_call 2 107 "$display", "\000" {0 0 0};
+    %vpi_call 2 108 "$display", "==============================" {0 0 0};
+    %vpi_call 2 109 "$display", "       TEST SUMMARY" {0 0 0};
+    %vpi_call 2 110 "$display", "==============================" {0 0 0};
+    %vpi_call 2 111 "$display", "Passed : %0d", v0x642d773eac80_0 {0 0 0};
+    %vpi_call 2 112 "$display", "Failed : %0d", v0x642d773eaa30_0 {0 0 0};
+    %load/vec4 v0x642d773eac80_0;
+    %load/vec4 v0x642d773eaa30_0;
+    %add;
+    %vpi_call 2 113 "$display", "Total  : %0d", S<0,vec4,s32> {1 0 0};
+    %vpi_call 2 114 "$display", "==============================" {0 0 0};
+    %vpi_call 2 116 "$finish" {0 0 0};
+    %end;
+    .thread T_7;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "tb/tb_led_blink.v";
+    "rtl/led_blink.v";
