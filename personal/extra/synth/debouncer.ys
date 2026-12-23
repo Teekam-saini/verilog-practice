@@ -1,0 +1,10 @@
+read_verilog -sv rtl/debouncer.v
+hierarchy -check -top debouncer
+proc
+opt
+techmap
+opt
+write_json synth/debouncer_net.json
+write_verilog synth/debouncer_net.v
+show -format png -prefix synth/debouncer
+tee -o synth/debouncer_stat.txt stat
