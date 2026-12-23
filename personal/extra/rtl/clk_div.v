@@ -1,6 +1,6 @@
 
 module clk_div #(
-    parameter integer div = 4
+    parameter integer div = 6
 )(
     input wire clk,
     input wire rst,

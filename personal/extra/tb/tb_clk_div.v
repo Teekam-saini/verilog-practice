@@ -3,7 +3,7 @@
 
 module tb_clk_div;
 
-    parameter integer DIV = 4;
+    parameter integer DIV = 6;
 
     reg clk;
     reg rst;
