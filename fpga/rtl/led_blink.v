@@ -1,5 +1,5 @@
 module led_blink #(
-    parameter width = 8
+    parameter width = 25
 ) (
     input  wire clk,
     output wire [5:0] leds

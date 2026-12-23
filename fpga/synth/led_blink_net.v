@@ -12,68 +12,201 @@ module led_blink(clk, leds);
   wire [5:0] leds;
   (* force_downto = 32'd1 *)
   (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:274.23-274.25" *)
-  (* unused_bits = "7" *)
-  wire [31:0] _00_;
+  (* unused_bits = "24" *)
+  wire [31:0] _000_;
   (* force_downto = 32'd1 *)
   (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:287.21-287.22" *)
-  wire [31:0] _01_;
+  wire [31:0] _001_;
   (* force_downto = 32'd1 *)
   (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:270.26-270.27" *)
-  (* unused_bits = "8" *)
-  wire [31:0] _02_;
+  (* unused_bits = "25" *)
+  wire [31:0] _002_;
   (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
-  wire _03_;
+  wire _003_;
   (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
-  wire _04_;
+  wire _004_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _005_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _006_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _007_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _008_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _009_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _010_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _011_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _012_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _013_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _014_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _015_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _016_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _017_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _018_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _019_;
+  (* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)
+  wire _020_;
   (* src = "rtl/led_blink.v:8.21-8.24" *)
-  reg [7:0] cnt = 8'h00;
+  reg [24:0] cnt = 25'h0000000;
   (* src = "rtl/led_blink.v:10.5-11.24" *)
   always @(posedge clk)
-    cnt[0] <= _01_[0];
+    cnt[10] <= _002_[10];
   (* src = "rtl/led_blink.v:10.5-11.24" *)
   always @(posedge clk)
-    cnt[1] <= _02_[1];
+    cnt[11] <= _002_[11];
   (* src = "rtl/led_blink.v:10.5-11.24" *)
   always @(posedge clk)
-    cnt[2] <= _02_[2];
+    cnt[12] <= _002_[12];
   (* src = "rtl/led_blink.v:10.5-11.24" *)
   always @(posedge clk)
-    cnt[3] <= _02_[3];
+    cnt[13] <= _002_[13];
   (* src = "rtl/led_blink.v:10.5-11.24" *)
   always @(posedge clk)
-    cnt[4] <= _02_[4];
+    cnt[14] <= _002_[14];
   (* src = "rtl/led_blink.v:10.5-11.24" *)
   always @(posedge clk)
-    cnt[5] <= _02_[5];
+    cnt[15] <= _002_[15];
   (* src = "rtl/led_blink.v:10.5-11.24" *)
   always @(posedge clk)
-    cnt[6] <= _02_[6];
+    cnt[16] <= _002_[16];
   (* src = "rtl/led_blink.v:10.5-11.24" *)
   always @(posedge clk)
-    cnt[7] <= _02_[7];
-  assign _01_[0] = ~cnt[0];
-  assign _02_[1] = cnt[1] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  cnt[0];
-  assign _02_[2] = cnt[2] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _00_[1];
-  assign _02_[3] = cnt[3] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _00_[2];
-  assign _02_[4] = cnt[4] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _00_[3];
-  assign _02_[5] = cnt[5] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _00_[4];
-  assign _02_[6] = cnt[6] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _00_[5];
-  assign _02_[7] = cnt[7] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _00_[6];
-  assign _00_[1] = cnt[1] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:240.19-240.41" *)  cnt[0];
-  assign _00_[3] = _03_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:240.19-240.41" *)  _00_[1];
-  assign _03_ = cnt[3] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[2];
-  assign _04_ = cnt[5] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[4];
-  assign _00_[5] = _04_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _00_[3];
-  assign _00_[2] = cnt[2] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _00_[1];
-  assign _00_[4] = cnt[4] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _00_[3];
-  assign _00_[6] = cnt[6] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _00_[5];
-  assign leds[0] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[2];
-  assign leds[1] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[3];
-  assign leds[2] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[4];
-  assign leds[3] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[5];
-  assign leds[4] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[6];
-  assign leds[5] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[7];
-  assign { _00_[31:8], _00_[0] } = { 24'h000000, cnt[0] };
-  assign _01_[31:1] = { 24'h000000, cnt[7:1] };
-  assign { _02_[31:8], _02_[0] } = { 23'h000000, _00_[7], _01_[0] };
+    cnt[17] <= _002_[17];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[18] <= _002_[18];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[19] <= _002_[19];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[20] <= _002_[20];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[21] <= _002_[21];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[22] <= _002_[22];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[23] <= _002_[23];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[24] <= _002_[24];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[0] <= _001_[0];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[1] <= _002_[1];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[2] <= _002_[2];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[3] <= _002_[3];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[4] <= _002_[4];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[5] <= _002_[5];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[6] <= _002_[6];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[7] <= _002_[7];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[8] <= _002_[8];
+  (* src = "rtl/led_blink.v:10.5-11.24" *)
+  always @(posedge clk)
+    cnt[9] <= _002_[9];
+  assign _001_[0] = ~cnt[0];
+  assign _002_[1] = cnt[1] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  cnt[0];
+  assign _002_[2] = cnt[2] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[1];
+  assign _002_[3] = cnt[3] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[2];
+  assign _002_[4] = cnt[4] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[3];
+  assign _002_[5] = cnt[5] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[4];
+  assign _002_[6] = cnt[6] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[5];
+  assign _002_[7] = cnt[7] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[6];
+  assign _002_[8] = cnt[8] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[7];
+  assign _002_[9] = cnt[9] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[8];
+  assign _002_[10] = cnt[10] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[9];
+  assign _002_[11] = cnt[11] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[10];
+  assign _002_[12] = cnt[12] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[11];
+  assign _002_[13] = cnt[13] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[12];
+  assign _002_[14] = cnt[14] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[13];
+  assign _002_[15] = cnt[15] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[14];
+  assign _002_[16] = cnt[16] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[15];
+  assign _002_[17] = cnt[17] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[16];
+  assign _002_[18] = cnt[18] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[17];
+  assign _002_[19] = cnt[19] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[18];
+  assign _002_[20] = cnt[20] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[19];
+  assign _002_[21] = cnt[21] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[20];
+  assign _002_[22] = cnt[22] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[21];
+  assign _002_[23] = cnt[23] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[22];
+  assign _002_[24] = cnt[24] ^(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25" *)  _000_[23];
+  assign _000_[1] = cnt[1] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:240.19-240.41" *)  cnt[0];
+  assign _000_[3] = _003_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:240.19-240.41" *)  _000_[1];
+  assign _000_[7] = _014_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:240.19-240.41" *)  _000_[3];
+  assign _000_[15] = _019_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:240.19-240.41" *)  _000_[7];
+  assign _003_ = cnt[3] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[2];
+  assign _004_ = cnt[5] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[4];
+  assign _005_ = cnt[7] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[6];
+  assign _006_ = cnt[9] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[8];
+  assign _007_ = cnt[11] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[10];
+  assign _008_ = cnt[13] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[12];
+  assign _009_ = cnt[15] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[14];
+  assign _010_ = cnt[17] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[16];
+  assign _011_ = cnt[19] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[18];
+  assign _012_ = cnt[21] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[20];
+  assign _013_ = cnt[23] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  cnt[22];
+  assign _014_ = _005_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  _004_;
+  assign _015_ = _007_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  _006_;
+  assign _016_ = _009_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  _008_;
+  assign _017_ = _011_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  _010_;
+  assign _018_ = _013_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  _012_;
+  assign _019_ = _016_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  _015_;
+  assign _020_ = _018_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:241.12-241.34" *)  _017_;
+  assign _000_[23] = _020_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[15];
+  assign _000_[11] = _015_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[7];
+  assign _000_[19] = _017_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[15];
+  assign _000_[5] = _004_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[3];
+  assign _000_[9] = _006_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[7];
+  assign _000_[13] = _008_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[11];
+  assign _000_[17] = _010_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[15];
+  assign _000_[21] = _012_ &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[19];
+  assign _000_[2] = cnt[2] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[1];
+  assign _000_[4] = cnt[4] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[3];
+  assign _000_[6] = cnt[6] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[5];
+  assign _000_[8] = cnt[8] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[7];
+  assign _000_[10] = cnt[10] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[9];
+  assign _000_[12] = cnt[12] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[11];
+  assign _000_[14] = cnt[14] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[13];
+  assign _000_[16] = cnt[16] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[15];
+  assign _000_[18] = cnt[18] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[17];
+  assign _000_[20] = cnt[20] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[19];
+  assign _000_[22] = cnt[22] &(* src = "rtl/led_blink.v:11.16-11.23|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:248.19-248.41" *)  _000_[21];
+  assign leds[0] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[19];
+  assign leds[1] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[20];
+  assign leds[2] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[21];
+  assign leds[3] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[22];
+  assign leds[4] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[23];
+  assign leds[5] = ~(* src = "rtl/led_blink.v:13.19-13.40" *) cnt[24];
+  assign { _000_[31:25], _000_[0] } = { 7'h00, cnt[0] };
+  assign _001_[31:1] = { 7'h00, cnt[24:1] };
+  assign { _002_[31:25], _002_[0] } = { 6'h00, _000_[24], _001_[0] };
 endmodule

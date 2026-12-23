@@ -1,0 +1,2 @@
+read_verilog rtl/led_blink.v
+synth_gowin -top led_blink -json build/led_blink.json
