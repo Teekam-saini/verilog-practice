@@ -1,0 +1,590 @@
+{
+  "creator": "Yosys 0.62 (git sha1 v0.62, g++ 15.3.0 -fPIC -O3)",
+  "modules": {
+    "clk_div": {
+      "attributes": {
+        "dynports": "00000000000000000000000000000001",
+        "top": "00000000000000000000000000000001",
+        "src": "rtl/clk_div.v:2.1-39.10"
+      },
+      "parameter_default_values": {
+        "div": "00000000000000000000000000000110"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "clk_out": {
+          "direction": "output",
+          "bits": [ 4 ]
+        },
+        "tick": {
+          "direction": "output",
+          "bits": [ 5 ]
+        }
+      },
+      "cells": {
+        "$auto$ff.cc:337:slice$101": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:16.5-37.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 6 ],
+            "E": [ 7 ],
+            "Q": [ 4 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$ff.cc:337:slice$137": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:16.5-37.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 8 ],
+            "Q": [ 5 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$ff.cc:337:slice$138": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:16.5-37.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 9 ],
+            "Q": [ 10 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$ff.cc:337:slice$139": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:16.5-37.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 11 ],
+            "Q": [ 12 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$ff.cc:337:slice$140": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:16.5-37.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 13 ],
+            "Q": [ 14 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$opt_expr.cc:609:replace_const_cells$189": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$auto$opt_expr.cc:609:replace_const_cells$193": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$auto$simplemap.cc:106:simplemap_bitop$145": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:30.26-30.38|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "B": [ 10 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$auto$simplemap.cc:106:simplemap_bitop$146": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:30.26-30.38|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:296.13-296.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "B": [ 18 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$auto$simplemap.cc:106:simplemap_bitop$184": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:30.26-30.38|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:293.27-293.63|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:240.19-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "B": [ 10 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$auto$simplemap.cc:157:simplemap_reduce$113": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:33.17-33.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "B": [ 20 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$auto$simplemap.cc:157:simplemap_reduce$115": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:33.17-33.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 14 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$auto$simplemap.cc:157:simplemap_reduce$126": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:33.38-33.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "B": [ 12 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$auto$simplemap.cc:157:simplemap_reduce$128": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:33.38-33.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23 ],
+            "B": [ 16 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$auto$simplemap.cc:227:simplemap_lognot$117": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:33.17-33.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$auto$simplemap.cc:227:simplemap_lognot$130": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:33.38-33.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "Y": [ 8 ]
+          }
+        },
+        "$auto$simplemap.cc:256:simplemap_logbin$131": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:33.17-33.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25 ],
+            "B": [ 8 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$auto$simplemap.cc:298:simplemap_mux$133": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:25.17-25.33|rtl/clk_div.v:25.13-31.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 15 ],
+            "S": [ 24 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$auto$simplemap.cc:298:simplemap_mux$134": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:25.17-25.33|rtl/clk_div.v:25.13-31.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 17 ],
+            "S": [ 24 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$simplemap.cc:298:simplemap_mux$135": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:25.17-25.33|rtl/clk_div.v:25.13-31.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 19 ],
+            "S": [ 24 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$simplemap.cc:46:simplemap_not$132": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:34.28-34.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "Y": [ 6 ]
+          }
+        },
+        "$auto$simplemap.cc:46:simplemap_not$166": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "rtl/clk_div.v:30.26-30.38|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "Y": [ 20 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0\\count[2:0]": {
+          "hide_name": 1,
+          "bits": [ 9, 11, 13 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:16.5-37.8"
+          }
+        },
+        "$0\\tick[0:0]": {
+          "hide_name": 1,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:16.5-37.8"
+          }
+        },
+        "$auto$rtlil.cc:3574:NotGate$194": {
+          "hide_name": 1,
+          "bits": [ 16 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:3574:NotGate$196": {
+          "hide_name": 1,
+          "bits": [ 20 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:148:simplemap_reduce$112": {
+          "hide_name": 1,
+          "bits": [ 21 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:148:simplemap_reduce$125": {
+          "hide_name": 1,
+          "bits": [ 23 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:277:simplemap_eqne$110": {
+          "hide_name": 1,
+          "bits": [ 22 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:277:simplemap_eqne$123": {
+          "hide_name": 1,
+          "bits": [ 24 ],
+          "attributes": {
+          }
+        },
+        "$eq$rtl/clk_div.v:33$4_Y": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:33.17-33.34"
+          }
+        },
+        "$logic_or$rtl/clk_div.v:33$6_Y": {
+          "hide_name": 1,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:33.17-33.53"
+          }
+        },
+        "$not$rtl/clk_div.v:34$7_Y": {
+          "hide_name": 1,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:34.28-34.36"
+          }
+        },
+        "$techmap$add$rtl/clk_div.v:30$3.$auto$alumacc.cc:512:replace_alu$102.CO": {
+          "hide_name": 1,
+          "bits": [ 10, 18, 26 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "rtl/clk_div.v:30.26-30.38|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:274.23-274.25",
+            "unused_bits": "2"
+          }
+        },
+        "$techmap$add$rtl/clk_div.v:30$3.$auto$alumacc.cc:512:replace_alu$102.P": {
+          "hide_name": 1,
+          "bits": [ 15, 12, 14 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "rtl/clk_div.v:30.26-30.38|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:287.21-287.22"
+          }
+        },
+        "$techmap$add$rtl/clk_div.v:30$3.$auto$alumacc.cc:512:replace_alu$102.Y": {
+          "hide_name": 1,
+          "bits": [ 15, 17, 19 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "rtl/clk_div.v:30.26-30.38|/nix/store/bds07ri0fhs9xllmb9sqcr9jfbfl2hli-yosys-0.62/bin/../share/yosys/techmap.v:270.26-270.27"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:5.16-5.19"
+          }
+        },
+        "clk_out": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:7.16-7.23"
+          }
+        },
+        "count": {
+          "hide_name": 0,
+          "bits": [ 10, 12, 14 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:14.21-14.26"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:6.16-6.19"
+          }
+        },
+        "tick": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "rtl/clk_div.v:8.16-8.20"
+          }
+        }
+      }
+    }
+  }
+}

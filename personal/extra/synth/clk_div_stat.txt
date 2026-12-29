@@ -1,0 +1,22 @@
+
+10. Printing statistics.
+
+=== clk_div ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+       29 wire bits
+        5 public wires
+        7 public wire bits
+        4 ports
+        4 port bits
+       22 cells
+        1   $_AND_
+        1   $_DFFE_PP0P_
+        4   $_DFF_PP0_
+        3   $_MUX_
+        6   $_NOT_
+        5   $_OR_
+        2   $_XOR_
+

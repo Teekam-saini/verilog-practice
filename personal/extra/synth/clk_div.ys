@@ -1,0 +1,10 @@
+read_verilog -sv rtl/clk_div.v
+hierarchy -check -top clk_div
+proc
+opt
+techmap
+opt
+write_json synth/clk_div_net.json
+write_verilog synth/clk_div_net.v
+show -format png -prefix synth/clk_div
+tee -o synth/clk_div_stat.txt stat
